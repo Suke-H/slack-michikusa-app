@@ -1,0 +1,12 @@
+[project]
+name = "slack-michikusa-app"
+version = "0.1.0"
+description = "Local Slack pomodoro timer app using Socket Mode."
+requires-python = ">=3.11"
+dependencies = [
+    "python-dotenv>=1.0",
+    "slack-bolt>=1.20",
+]
+
+[tool.uv]
+package = false
